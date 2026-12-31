@@ -23,7 +23,7 @@ tool design, failure handling, observability, cost.
 |---|--------|--------|
 | 01 | [Agent termination](workers/01-agent-termination/) — step budgets, stop signals, escalation | ✅ |
 | 02 | [MCP tool server](mcp-tools/code-tools/) — read_file, search_code, list_files | ✅ |
-| 03 | Kafka event pipeline | ⏳ |
+| 03 | [Kafka event pipeline](workers/03-kafka-event-pipeline/) — keyed partitioning, idempotent consumer, DLQ | ✅ |
 | 04 | Code-review agent v1 | ⏳ |
 | 05 | Observability | ⏳ |
 | 06 | Guardrails + human-in-the-loop | ⏳ |
